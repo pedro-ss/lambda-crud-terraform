@@ -1,0 +1,10 @@
+{
+  "name": "lambda-crud",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.680.0",
+    "@aws-sdk/lib-dynamodb": "^3.680.0",
+    "uuid": "^9.0.1"
+  }
+}
