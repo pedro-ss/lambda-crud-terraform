@@ -4,7 +4,6 @@
   "type": "module",
   "dependencies": {
     "@aws-sdk/client-dynamodb": "^3.680.0",
-    "@aws-sdk/lib-dynamodb": "^3.680.0",
-    "uuid": "^9.0.1"
+    "@aws-sdk/lib-dynamodb": "^3.680.0"
   }
 }

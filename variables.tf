@@ -1,4 +1,4 @@
-variable "aws_region" {
+variable "aws_region_defined" {
   default = "us-east-1"
 }
 
@@ -11,5 +11,5 @@ variable "project_name" {
 }
 
 variable "environment" {
-  default = "IFPE"
+  default = "deploy"
 }
